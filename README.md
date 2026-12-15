@@ -6,6 +6,19 @@ Hermes Mobile is an independent project. It is not affiliated with or endorsed b
 
 > **Beta.** This is a personal project I've been building for myself and it's still in beta. It's provided as is, with no warranty and no liability from my end whatsoever. Use it at your own risk. It's a cool project though, and I'm sharing it as a foundation you can build on top of for your own setup.
 
+> **Made with AI.** The code in this project was generated with Claude Opus 5.5 (Anthropic), with me directing the design, testing it and running it day to day.
+
+## Screenshots
+
+Running against the mock gateway in `dev/` with demo chats.
+
+<p>
+<img src="docs/screenshots/chats.png" width="200" alt="Chat drawer with status dots">
+<img src="docs/screenshots/chat.png" width="200" alt="Chat with a Markdown reply">
+<img src="docs/screenshots/models.png" width="200" alt="Per-chat model picker">
+<img src="docs/screenshots/question.png" width="200" alt="Answering the agent's question">
+</p>
+
 ## Features
 
 - Session list with search, pinned chats, project folders and status dots (running, waiting for you, unread reply).

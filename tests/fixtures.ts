@@ -6,6 +6,7 @@ export interface MockSession {
   title: string
   pinned?: boolean
   unread?: boolean
+  messages?: Array<{ role: 'user' | 'assistant'; text: string; row_id: number }>
 }
 
 export class Mock {
