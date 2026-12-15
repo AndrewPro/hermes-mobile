@@ -1,0 +1,28 @@
+{
+  "name": "hermes-mobile",
+  "private": true,
+  "version": "0.6.1",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "node scripts/check-contract.mjs && node scripts/sync-sources.mjs && tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "playwright test",
+    "check": "npm run build && playwright test"
+  },
+  "dependencies": {
+    "@preact/signals": "^2.11.4",
+    "dompurify": "^3.5.1",
+    "highlight.js": "^11.12.0",
+    "marked": "^18.4.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.0-alpha-1781023400000",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/dompurify": "^3.2.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}

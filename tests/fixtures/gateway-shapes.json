@@ -1,0 +1,288 @@
+{
+ "client.capabilities": [
+  "canonical_clarify_batch",
+  "client_activity",
+  "client_activity_connection",
+  "declines_not_shown",
+  "device_bridge",
+  "device_bridge_connections",
+  "device_bridge_profiles",
+  "project_sessions_paging",
+  "server_requests"
+ ],
+ "config.get.full": [
+  "config"
+ ],
+ "config.get.mode": [
+  "value"
+ ],
+ "image.attach_bytes": [
+  "attached",
+  "bytes",
+  "count",
+  "mime",
+  "name",
+  "path",
+  "remainder",
+  "text"
+ ],
+ "model.options": [
+  "model",
+  "provider",
+  "providers"
+ ],
+ "profiles.list": [
+  "bot_mode_protocol",
+  "install_id",
+  "profiles"
+ ],
+ "project.node": [
+  "color",
+  "hasMore",
+  "icon",
+  "id",
+  "isAuto",
+  "isNoProject",
+  "label",
+  "lastActive",
+  "nextCursor",
+  "path",
+  "previewSessions",
+  "repos",
+  "sessionCount",
+  "sessionIds",
+  "shelfSessions",
+  "totalCostUsd",
+  "totalTokens"
+ ],
+ "projects.project_sessions": [
+  "project"
+ ],
+ "projects.tree": [
+  "active_id",
+  "projects",
+  "scoped_session_ids"
+ ],
+ "rest.image": [
+  "dataUrl"
+ ],
+ "rest.search": [
+  "results"
+ ],
+ "rest.sessions": [
+  "limit",
+  "offset",
+  "sessions",
+  "storage",
+  "total"
+ ],
+ "rest.sessions.row": [
+  "actual_cost_usd",
+  "api_call_count",
+  "archived",
+  "auto_archived",
+  "billing_base_url",
+  "billing_mode",
+  "billing_provider",
+  "cache_read_tokens",
+  "cache_write_tokens",
+  "chat_id",
+  "chat_type",
+  "compression_failure_cooldown_until",
+  "compression_failure_error",
+  "compression_fallback_streak",
+  "compression_ineffective_count",
+  "compression_overload_streak",
+  "compression_recovery_deadline",
+  "cost_source",
+  "cost_status",
+  "created_source",
+  "cwd",
+  "display_name",
+  "end_reason",
+  "ended_at",
+  "estimated_cost_usd",
+  "expiry_finalized",
+  "git_branch",
+  "git_repo_root",
+  "handoff_error",
+  "handoff_platform",
+  "handoff_state",
+  "hidden",
+  "id",
+  "input_tokens",
+  "is_active",
+  "is_default_profile",
+  "last_active",
+  "last_activity_at",
+  "last_activity_description",
+  "last_activity_provenance",
+  "last_read_at",
+  "message_count",
+  "model",
+  "origin_json",
+  "output_tokens",
+  "parent_session_id",
+  "pinned",
+  "preview",
+  "pricing_version",
+  "profile",
+  "profile_name",
+  "project_id",
+  "prompt_cache_clock",
+  "reasoning_tokens",
+  "rewind_count",
+  "runtime_generation",
+  "runtime_revision",
+  "session_key",
+  "source",
+  "started_at",
+  "thread_id",
+  "title",
+  "title_source",
+  "tool_call_count",
+  "tool_names",
+  "transcript_revision",
+  "transport_profile",
+  "unread",
+  "user_id"
+ ],
+ "rest.ticket": [
+  "ticket",
+  "ttl_seconds"
+ ],
+ "session.active_list": [
+  "sessions"
+ ],
+ "session.active_list.row": [
+  "current",
+  "id",
+  "last_active",
+  "message_count",
+  "model",
+  "preview",
+  "session_key",
+  "source",
+  "started_at",
+  "status",
+  "title"
+ ],
+ "session.create": [
+  "authority_epoch",
+  "execution_generation",
+  "info",
+  "last_sequence",
+  "message_count",
+  "messages",
+  "open_requests",
+  "pending",
+  "pending_connection",
+  "prompts",
+  "queue_held",
+  "replay_epoch",
+  "revision",
+  "running",
+  "session_id",
+  "stored_session_id",
+  "subscription_id",
+  "todo_state"
+ ],
+ "session.info.effort": [
+  "api_mode",
+  "approval_mode",
+  "archived",
+  "branch",
+  "client",
+  "credential_hint",
+  "cwd",
+  "desktop_protocol",
+  "enabled_toolsets",
+  "fast",
+  "last_active_at",
+  "launch_request",
+  "lazy",
+  "mcp_servers",
+  "model",
+  "profile_id",
+  "profile_name",
+  "project",
+  "provider",
+  "reasoning_effort",
+  "reasoning_effort_wire",
+  "release_date",
+  "service_tier",
+  "skills",
+  "source",
+  "started_at",
+  "terminal_backend",
+  "title",
+  "tool_availability",
+  "tool_count",
+  "tools",
+  "update_behind",
+  "update_command",
+  "usage",
+  "version",
+  "yolo"
+ ],
+ "session.mutate": [
+  "execution_generation",
+  "operation",
+  "revision",
+  "session_id",
+  "unread"
+ ],
+ "session.reasoning": [
+  "effort",
+  "execution_generation",
+  "operation",
+  "revision",
+  "session_id"
+ ],
+ "session.resume": [
+  "authority_epoch",
+  "display_messages",
+  "execution_generation",
+  "info",
+  "last_sequence",
+  "message_count",
+  "messages",
+  "open_requests",
+  "pending",
+  "pending_connection",
+  "prompts",
+  "queue_held",
+  "replay_epoch",
+  "revision",
+  "running",
+  "session_id",
+  "stored_session_id",
+  "subscription_id",
+  "todo_state"
+ ],
+ "speak.end": [
+  "type"
+ ],
+ "speak.pcm_bytes": [
+  ">4800"
+ ],
+ "speak.post": [
+  "data_url",
+  "mime_type",
+  "ok",
+  "provider"
+ ],
+ "speak.start": [
+  "channels",
+  "sample_rate",
+  "type"
+ ],
+ "speak.ticket": [
+  "ticket",
+  "ttl_seconds"
+ ],
+ "ws.ready": [
+  "payload",
+  "type"
+ ]
+}

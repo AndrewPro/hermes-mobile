@@ -1,0 +1,28 @@
+node_modules/
+dist/
+build/
+*.log
+__pycache__/
+test-results/
+playwright-report/
+.gradle/
+local.properties
+
+# Local and private configuration (committed templates end in .example)
+.env
+.env.*
+!.env.example
+public/models.json
+deploy/deploy.env
+android/release.env
+android/assetlinks.json
+.hermes/
+dev/legacy/
+dev/local/
+
+# Signing material and build outputs
+*.jks
+*.keystore
+*.p12
+*.apk
+*.idsig

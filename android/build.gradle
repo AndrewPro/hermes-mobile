@@ -1,0 +1,27 @@
+plugins { id 'com.android.application' version '8.9.2' }
+
+// Per-deployment values: pass with -P (android/release.sh reads them from android/release.env).
+def appId = (findProperty('appId') ?: 'com.example.hermesmobile').toString()
+def appHost = (findProperty('appHost') ?: 'hermes.example.com').toString()
+
+android {
+    namespace 'com.example.hermesmobile'
+    compileSdk 36
+    testOptions.unitTests.includeAndroidResources = true
+    dependencies {
+        testImplementation 'junit:junit:4.13.2'
+        testImplementation 'org.robolectric:robolectric:4.16.1'
+    }
+    defaultConfig {
+        applicationId appId
+        minSdk 26
+        targetSdk 36
+        versionCode((findProperty('code') ?: '1').toString().toInteger())
+        versionName "1.0.${versionCode}"
+        resValue 'string', 'launch_url', "https://${appHost}/m/?apk=${versionCode}"
+        // Quotes are escaped for the generated string resource (aapt strips bare double quotes).
+        resValue 'string', 'asset_statements',
+            ('[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"web","site":"https://' + appHost + '"}}]').replace('"', '\\"')
+    }
+}
+dependencies { implementation 'androidx.browser:browser:1.10.0' }

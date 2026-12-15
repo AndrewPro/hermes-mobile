@@ -1,0 +1,11 @@
+.hm-update {
+  position: fixed; z-index: 15; top: calc(var(--top-h) + env(safe-area-inset-top) + 8px);
+  left: 50%; transform: translateX(-50%); width: min(360px, 92vw);
+  background: var(--surface); color: var(--fg); border: 1px solid var(--line);
+  border-radius: 18px; box-shadow: 0 6px 24px #0003; padding: 14px 16px 4px;
+  font-size: 14px; line-height: 1.5; overflow-wrap: anywhere;
+}
+.hm-update strong { display: block; }
+.hm-update div { color: var(--fg-2); }
+.hm-update button { min-height: 44px; padding-right: 20px; color: var(--fg-2); }
+.hm-update button:last-child { color: var(--fg); font-weight: 600; }

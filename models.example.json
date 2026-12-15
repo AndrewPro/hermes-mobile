@@ -1,0 +1,23 @@
+[
+  {
+    "id": "opus",
+    "label": "Opus 5.5",
+    "desc": "Anthropic",
+    "model": "claude-opus-5-5",
+    "provider": "anthropic"
+  },
+  {
+    "id": "gpt",
+    "label": "GPT 6.3 Astra",
+    "desc": "OpenAI Codex",
+    "model": "gpt-6.3-astra",
+    "provider": "openai-codex"
+  },
+  {
+    "id": "local",
+    "label": "Local model",
+    "desc": "Self-hosted, OpenAI-compatible",
+    "model": "my-local-model",
+    "provider": "custom"
+  }
+]

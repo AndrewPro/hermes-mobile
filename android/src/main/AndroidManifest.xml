@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <queries><intent><action android:name="android.support.customtabs.action.CustomTabsService"/></intent></queries>
+    <application android:label="Hermes Mobile" android:icon="@mipmap/launcher" android:theme="@style/Launch" android:allowBackup="false" android:usesCleartextTraffic="false">
+        <meta-data android:name="asset_statements" android:resource="@string/asset_statements"/>
+        <activity android:name=".LaunchActivity" android:exported="false" android:alwaysRetainTaskState="true"/>
+        <!-- The launcher component is <applicationId>.MainActivity whatever the Java package is, so a
+             build with a different applicationId keeps a stable home-screen entry across updates. -->
+        <activity-alias android:name="${applicationId}.MainActivity" android:targetActivity=".LaunchActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+    </application>
+</manifest>

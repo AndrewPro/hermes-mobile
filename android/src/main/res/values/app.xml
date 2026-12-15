@@ -1,0 +1,9 @@
+<resources>
+    <color name="background">#0c0c0c</color>
+    <color name="conversation">#1a1a1a</color>
+    <style name="Launch" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowSplashScreenBackground">@color/background</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/launcher</item>
+    </style>
+</resources>
